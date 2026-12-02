@@ -79,6 +79,45 @@
         }
       ],
       "repo": "arcanolab/arcano-expand-header-buttons"
+    },
+    {
+      "id": "arcano-anel",
+      "exp": "EXP-02",
+      "title": "Arcano Rings & Runes",
+      "version": "1.0.0",
+      "date": "2026-12-01",
+      "tier": "free",
+      "free": true,
+      "manifest": "https://github.com/arcanolab/arcano-rings-and-runes/releases/latest/download/module.json",
+      "url": "https://github.com/arcanolab/arcano-rings-and-runes",
+      "repo": "arcanolab/arcano-rings-and-runes",
+      "summary": {
+        "en": "The Ring of Spell Storing for D&D 5e: store spells with the original caster's DC and attack bonus, then cast them from the sheet with no spell slot spent. Each spell leaves the ring once it's cast.",
+        "pt-BR": "O Anel de Armazenar Magias para D&D 5e: guarde magias com a CD e o bônus de ataque de quem conjurou e conjure pela ficha sem gastar espaço de magia. Cada magia sai do anel depois de usada."
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-01",
+          "kind": "release",
+          "notes": {
+            "pt-BR": [
+              "Lista própria na aba de Magias, com a capacidade do anel desenhada como espaços de magia",
+              "Janela de busca das magias permitidas, com a CD, o bônus de ataque e o atributo de quem conjurou",
+              "Guarde a magia acima do círculo dela; conjure pela ficha sem gastar espaço, e ela sai do anel",
+              "Concentração tratada; dá para descartar sem conjurar",
+              "Funciona com os anéis do SRD 2014, 2024 e do Guia do Mestre, o Spell Storing do Guardião Escudo e qualquer item que o mestre configurar"
+            ],
+            "en": [
+              "Its own list in the Spells tab, with the ring's capacity drawn like spell slots",
+              "A search window for the allowed spells, with the original caster's DC, attack bonus and ability",
+              "Store a spell above its level; cast it from the sheet with no spell slot spent, and it leaves the ring",
+              "Concentration handled; discard without casting",
+              "Works with the SRD 2014, 2024 and Dungeon Master's Guide rings, the Shield Guardian's Spell Storing, and any item the GM configures"
+            ]
+          }
+        }
+      ]
     }
   ]
 }
